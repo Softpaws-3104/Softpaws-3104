@@ -1,14 +1,13 @@
-\<!-- Profile Banner -->
 
-\<p align="center">   \<img src="softpaws-blue-banner.png" alt="Softpaws Cybersecurity Banner" width="100%"> \</p>
+# Hi, I'm Madhur Kanoje 👋
 
-\<h1 align="center">Hi, I'm Madhur Kanoje 👋\</h1>
+### Cybersecurity | Network Security | Digital Forensics | Kubernetes Security
 
-\<h3 align="center">Cybersecurity | Network Security | Digital Forensics | Kubernetes Security\</h3>
+**Securing systems, one layer at a time.**
 
-\<p align="center">   \<strong>Securing systems, one layer at a time.\</strong> \</p>
-
-\<p align="center">   \<a href="[https://github.com/Softpaws-3104](https://github.com/Softpaws-3104)">     \<img src="[https://img.shields.io/badge/GitHub-Softpaws--3104-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Softpaws--3104-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a>   \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-2563EB?style=for-the-badge](https://img.shields.io/badge/Focus-Cybersecurity-2563EB?style=for-the-badge)" alt="Cybersecurity">   \<img src="[https://img.shields.io/badge/Graduation-2027-0F766E?style=for-the-badge](https://img.shields.io/badge/Graduation-2027-0F766E?style=for-the-badge)" alt="Graduation 2027"> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Softpaws--3104-181717?style=for-the-badge&logo=github)](https://github.com/Softpaws-3104)
+![Focus](https://img.shields.io/badge/Focus-Cybersecurity-2563EB?style=for-the-badge)
+![Graduation](https://img.shields.io/badge/Graduation-2027-0F766E?style=for-the-badge)
 
 ---
 
@@ -32,35 +31,33 @@ I enjoy exploring how security threats operate, developing detection approaches,
 
 ### Programming & Development
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white](https://img.shields.io/badge/Bash-121011?style=flat-square\&logo=gnubash\&logoColor=white)" alt="Bash">
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="SQL">
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" alt="React">
-&#x20; \<img src="[https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=flat-square\&logo=vite\&logoColor=white)" alt="Vite">
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 ### Cybersecurity & Networking
 
-\<p>   \<img src="[https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square\&logo=kalilinux\&logoColor=white)" alt="Kali Linux">   \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square\&logo=wireshark\&logoColor=white)" alt="Wireshark">   \<img src="[https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white](https://img.shields.io/badge/Splunk-000000?style=flat-square\&logo=splunk\&logoColor=white)" alt="Splunk">   \<img src="[https://img.shields.io/badge/Scapy-Network_Security-2563EB?style=flat-square](https://img.shields.io/badge/Scapy-Network_Security-2563EB?style=flat-square)" alt="Scapy">   \<img src="[https://img.shields.io/badge/tcpdump-Network_Analysis-475569?style=flat-square](https://img.shields.io/badge/tcpdump-Network_Analysis-475569?style=flat-square)" alt="tcpdump"> \</p>
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Scapy](https://img.shields.io/badge/Scapy-Network_Security-2563EB?style=flat-square)
+![tcpdump](https://img.shields.io/badge/tcpdump-Network_Analysis-475569?style=flat-square)
 
 ### Cloud & Infrastructure Security
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square\&logo=kubernetes\&logoColor=white)" alt="Kubernetes">
-&#x20; \<img src="[https://img.shields.io/badge/Falco-00AEC7?style=flat-square&logo=falco&logoColor=white](https://img.shields.io/badge/Falco-00AEC7?style=flat-square\&logo=falco\&logoColor=white)" alt="Falco">
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub">
-\</p>
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Falco](https://img.shields.io/badge/Falco-00AEC7?style=flat-square&logo=falco&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ### Machine Learning & Data Analysis
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn">
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" alt="Pandas">
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" alt="NumPy">
-&#x20; \<img src="[https://img.shields.io/badge/Isolation_Forest-Anomaly_Detection-64748B?style=flat-square](https://img.shields.io/badge/Isolation_Forest-Anomaly_Detection-64748B?style=flat-square)" alt="Isolation Forest">
-\</p>
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Isolation Forest](https://img.shields.io/badge/Isolation_Forest-Anomaly_Detection-64748B?style=flat-square)
 
 ---
 
@@ -117,7 +114,8 @@ Research project investigating fileless malware identification through signature
 
 ### Fileless Malware Identification Through Signature-Based Analysis and Memory Forensics
 
-\<p>   \<img src="[https://img.shields.io/badge/ACCT_2027-Accepted-15803D?style=flat-square](https://img.shields.io/badge/ACCT_2027-Accepted-15803D?style=flat-square)" alt="Accepted">   \<img src="[https://img.shields.io/badge/Paper_ID-909-2563EB?style=flat-square](https://img.shields.io/badge/Paper_ID-909-2563EB?style=flat-square)" alt="Paper ID 909"> \</p>
+![Accepted](https://img.shields.io/badge/ACCT_2027-Accepted-15803D?style=flat-square)
+![Paper ID](https://img.shields.io/badge/Paper_ID-909-2563EB?style=flat-square)
 
 - **Conference:** Asian Conference on Confluence in Technology (ACCT 2027)
 - **Status:** Accepted for presentation and publication in conference proceedings
@@ -158,19 +156,12 @@ Research project investigating fileless malware identification through signature
 
 ## 🤝 Connect With Me
 
-\<p>
-&#x20; \<a href="mailto\:madhurkanoje672\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Softpaws-3104](https://github.com/Softpaws-3104)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-&#x20; \</a>
-\</p>
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhurkanoje672@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Softpaws-3104)
 
 **Portfolio:** Add your deployed GitHub Pages URL once it is live.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>🔵 Securing systems, one layer at a time.\</strong>
-\</p>
+**🔵 Securing systems, one layer at a time.**
